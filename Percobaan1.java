@@ -1,10 +1,10 @@
 public class Percobaan1{
 
     static int faktorialRekursif(int n) {
-        if (n == 0) {
+       if (n == 0) {
             return 1;
         } else {
-            return n * faktorialRekursif(n - 1);
+            return n * faktorialRekursif(n + 1);   // SALAH: n menjauhi base case
         }
     }
 
@@ -26,6 +26,8 @@ public class Percobaan1{
 
           // Soal 3: cek hasil trace faktorialRekursif(4)
         System.out.println("faktorialRekursif(4) = " + faktorialRekursif(4));
+        // Soal 4: cek hasil trace faktorialRekursif(5)
+        System.out.println(faktorialRekursif(5));  // StackOverflowError
         }
     }
 }

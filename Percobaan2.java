@@ -4,8 +4,10 @@ public class Percobaan2 {
 
     static int hitungPangkat(int x, int y) {
         if (y == 0) {                       // base case
+            System.out.print("1");
             return 1;
         } else {                            // recursion call
+            System.out.print(x + "x");
             return x * hitungPangkat(x, y - 1);
         }
     }
@@ -19,6 +21,8 @@ public class Percobaan2 {
         System.out.print("Pangkat: ");
         pangkat = sc.nextInt();
 
-        System.out.println(hitungPangkat(bilangan, pangkat));
+        System.out.print("Deret: ");
+        int hasil = hitungPangkat(bilangan, pangkat);
+        System.out.println(" = " + hasil);
     }
 }

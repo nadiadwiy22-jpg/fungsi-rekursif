@@ -3,9 +3,9 @@ import java.util.Scanner;
 public class Percobaan3 {
 
     static double hitungLaba(double saldo, int tahun) {
-        if (tahun == 0) {                       // base case
+        if (tahun == 0) {                           // Base Case
             return (saldo);
-        } else {                                // recursion call
+        } else {                                    // Recursion Call
             return (1.11 * hitungLaba(saldo, tahun - 1));
         }
     }
@@ -16,8 +16,8 @@ public class Percobaan3 {
         int tahun;
 
         System.out.print("Jumlah saldo awal : ");
-        saldoAwal = sc.nextInt();
-        System.out.print("Lamanya investasi (tahun) :");
+        saldoAwal = sc.nextDouble();
+        System.out.print("Lamanya investasi (tahun) : ");
         tahun = sc.nextInt();
 
         System.out.print("Jumlah saldo setelah " + tahun + " tahun : ");
